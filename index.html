@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>欣哥 · 个人主页</title>
+<meta name="description" content="欣哥：Web3 观察者 · AI 工具玩家 · 折腾不止。追踪区块链项目官方动态，用 AI 把信息变成简报和短视频。">
+<meta name="theme-color" content="#050b1f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="欣哥 · 个人主页">
+<meta property="og:description" content="Web3 观察者 · AI 工具玩家 · 折腾不止">
+<meta property="og:url" content="https://lvlixin168.loc.cc/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="欣哥 · 个人主页">
+<meta name="twitter:description" content="Web3 观察者 · AI 工具玩家 · 折腾不止">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%233ba7ff%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2243%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2236%22%20font-weight%3D%22700%22%20fill%3D%22white%22%3E%E6%AC%A3%3C%2Ftext%3E%3C%2Fsvg%3E">
+<style>
+:root{--bg:#050b1f;--card:rgba(255,255,255,.06);--line:rgba(120,190,255,.25);--blue:#3ba7ff;--text:#e8f1ff;--muted:#9fb4d4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.7;overflow-x:hidden}
+.glow{position:fixed;inset:-20% -10% auto auto;width:70vmax;height:70vmax;background:radial-gradient(circle,rgba(59,167,255,.28),transparent 60%);filter:blur(40px);z-index:-1;animation:drift 18s ease-in-out infinite alternate}
+.glow.b{inset:auto auto -25% -15%;background:radial-gradient(circle,rgba(130,90,255,.22),transparent 60%);animation-duration:24s}
+@keyframes drift{to{transform:translate(-8%,6%) scale(1.1)}}
+.grid{position:fixed;inset:0;z-index:-1;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;opacity:.12;-webkit-mask-image:radial-gradient(circle at 50% 30%,#000,transparent 75%);mask-image:radial-gradient(circle at 50% 30%,#000,transparent 75%)}
+main{max-width:880px;margin:0 auto;padding:72px 22px 48px}
+.hero{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.avatar{width:112px;height:112px;border-radius:32px;display:grid;place-items:center;font-size:52px;font-weight:900;background:linear-gradient(135deg,#3ba7ff,#6b5bff);box-shadow:0 18px 50px rgba(59,167,255,.45)}
+h1{font-size:clamp(40px,8vw,64px);font-weight:900;letter-spacing:2px;line-height:1.1}
+.tag{color:var(--blue);font-weight:700;margin-top:8px;font-size:18px}
+.intro{margin-top:30px;font-size:18px;color:var(--muted);max-width:640px}
+h2{margin:56px 0 18px;font-size:22px;display:flex;align-items:center;gap:12px}
+h2::before{content:"";width:6px;height:22px;border-radius:3px;background:var(--blue);box-shadow:0 0 14px var(--blue)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:var(--blue)}
+.card .ic{font-size:28px}
+.card h3{margin:10px 0 6px;font-size:18px}
+.card p{color:var(--muted);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:rgba(59,167,255,.08);font-size:15px}
+.quote{margin-top:56px;padding:26px;border-radius:22px;background:linear-gradient(135deg,rgba(59,167,255,.16),rgba(107,91,255,.12));border:1px solid var(--line);font-size:17px;font-weight:600}
+.vids{display:grid;gap:18px}
+.vid{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.vid video{display:block;width:100%;aspect-ratio:9/16;max-height:70vh;background:#000}
+.vid .meta{padding:16px 20px 20px}
+.vid .meta h3{font-size:17px}
+.vid .meta p{color:var(--muted);font-size:14px;margin-top:4px}
+footer{margin-top:48px;text-align:center;color:var(--muted);font-size:13px}
+.fade{opacity:0;transform:translateY(16px);animation:in .8s forwards}
+@keyframes in{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.fade{animation:none;opacity:1;transform:none}.glow{animation:none}}
+@media (max-width:520px){main{padding:48px 18px 36px}.avatar{width:88px;height:88px;border-radius:26px;font-size:42px}.intro{font-size:16px}h2{margin:44px 0 16px}}
+</style>
+</head>
+<body>
+<div class="glow"></div><div class="glow b"></div><div class="grid"></div>
+<main>
+  <section class="hero fade">
+    <div class="avatar" aria-hidden="true">欣</div>
+    <div>
+      <h1>欣哥</h1>
+      <div class="tag">Web3 观察者 · AI 工具玩家 · 折腾不止</div>
+    </div>
+  </section>
+  <p class="intro fade" style="animation-delay:.15s">你好，我是欣哥。每天关注区块链项目的官方动态，喜欢用 AI 把信息变成简报和短视频，也爱研究各种网络与效率工具。好奇心是我最大的生产力。</p>
+
+  <h2 class="fade" style="animation-delay:.25s">我在关注</h2>
+  <div class="cards">
+    <div class="card fade" style="animation-delay:.3s"><div class="ic">🟣</div><h3>Pi Network</h3><p>追踪官方博客与生态峰会，关注开发者生态与应用落地。</p></div>
+    <div class="card fade" style="animation-delay:.38s"><div class="ic">🔗</div><h3>InterLink</h3><p>阅读官方博客更新，了解项目进展与新功能。</p></div>
+    <div class="card fade" style="animation-delay:.46s"><div class="ic">🌙</div><h3>SidraChain</h3><p>关注官方推特消息，第一时间掌握动态。</p></div>
+  </div>
+
+  <h2 class="fade" style="animation-delay:.5s">我在做</h2>
+  <div class="cards">
+    <div class="card fade" style="animation-delay:.55s"><div class="ic">🎬</div><h3>AI 资讯短视频</h3><p>把官方更新自动整理成中文简报和 4K 竖屏动效视频。</p></div>
+    <div class="card fade" style="animation-delay:.62s"><div class="ic">🤖</div><h3>AI 工具实验</h3><p>试用各类 AI 助手与开发工具，找到真正好用的工作流。</p></div>
+    <div class="card fade" style="animation-delay:.69s"><div class="ic">🛰️</div><h3>网络与效率</h3><p>研究节点、线路与自动化，让工具为我所用。</p></div>
+  </div>
+
+  <h2 class="fade" style="animation-delay:.72s">我的视频</h2>
+  <div class="vids fade" style="animation-delay:.74s">
+    <div class="vid">
+      <video controls playsinline preload="none" poster="videos/pi-dev-ai-era.jpg" src="videos/pi-dev-ai-era.mp4"></video>
+      <div class="meta"><h3>Pi Network：AI 时代的开发者机遇</h3><p>2026-11-14 · 官方博客解读 · 4K 竖屏 · 1 分 11 秒</p></div>
+    </div>
+  </div>
+
+  <h2 class="fade" style="animation-delay:.75s">关键词</h2>
+  <div class="chips fade" style="animation-delay:.8s">
+    <span class="chip">Web3</span><span class="chip">区块链</span><span class="chip">AI</span><span class="chip">自动化</span><span class="chip">短视频</span><span class="chip">效率工具</span><span class="chip">终身学习</span>
+  </div>
+
+  <div class="quote fade" style="animation-delay:.9s">保持好奇，持续折腾，让信息为我所用。</div>
+  <footer>© 2026 欣哥</footer>
+</main>
+</body>
+</html>
